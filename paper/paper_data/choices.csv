@@ -1,0 +1,8 @@
+universe,model,train_markets,risk_aversion,epochs,validation_sharpe
+pit,us_model,us,10.0,1600,0.5996157836881861
+pit,multi_market,canada+us+europe+japan,10.0,1600,0.4231059704525296
+pit,mlp,us,100.0,1600,0.3499884132939019
+pit,single_market_canada,canada,100.0,1600,0.7349487579137128
+pit,single_market_europe,europe,10.0,10,0.7438855287911107
+pit,single_market_japan,japan,10.0,400,0.1406628289430381
+biased,us_model,us,1.0,200,0.8407532338683206

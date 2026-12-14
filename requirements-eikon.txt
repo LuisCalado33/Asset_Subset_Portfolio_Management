@@ -1,0 +1,2 @@
+# Only for the download of the data (data_pipeline/), with a Refinitiv/LSEG Workspace session
+eikon==1.1.18

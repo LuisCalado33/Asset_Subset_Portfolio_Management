@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Beyond the fixed universe: training permutation-equivariant portfolio networks on random asset subsets"
+authors:
+  - name: "Anonymous authors"
+type: software
+license: MIT

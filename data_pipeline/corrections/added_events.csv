@@ -1,0 +1,9 @@
+market,date,ric,name,change,source,note
+us,1988-02-25,CPQ.N^E02,Compaq Computer,Joiner,CRSP (WRDS S&P 500 Constituent Changes),Missing from the Eikon log (neither joiner nor leaver). CRSP: in the S&P 500 from 1988-02-25 to 2002-05-03.
+us,2002-05-06,CPQ.N^E02,Compaq Computer,Leaver,CRSP (WRDS S&P 500 Constituent Changes),First day out after its last day in (2002-05-03); acquired by HP.
+us,1995-05-22,ETS.N^C06,Cabletron Systems / Enterasys,Joiner,CRSP (WRDS S&P 500 Constituent Changes),Missing from the Eikon log. CRSP: from 1995-05-22 to 2001-08-03.
+us,2001-08-06,ETS.N^C06,Cabletron Systems / Enterasys,Leaver,CRSP (WRDS S&P 500 Constituent Changes),First day out after its last day in (2001-08-03). No effect on the universe: it leaves before anything is eligible.
+us,2002-02-01,RATL.O^B03,Rational Software,Joiner,CRSP (WRDS S&P 500 Constituent Changes),Missing from the Eikon log. CRSP: from 2002-02-01 to 2003-02-21.
+us,2003-02-24,RATL.O^B03,Rational Software,Leaver,CRSP (WRDS S&P 500 Constituent Changes),First day out after its last day in (2003-02-21); acquired by IBM.
+japan,2000-10-02,8305.T^C03,Mizuho Holdings,Joiner,Nikkei: History of Component Change,Replaces Tekken (whose leaver is in the log). Missing from the Eikon log.
+japan,2003-03-06,8305.T^C03,Mizuho Holdings,Leaver,Nikkei: History of Component Change,Leaves when it merges into Mizuho Financial Group (which joins on 2003-03-13 and is in the log).

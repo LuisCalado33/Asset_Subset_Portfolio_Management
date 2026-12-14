@@ -1,0 +1,15 @@
+# Licensed data (Refinitiv/LSEG Eikon) and outputs of the runs: never commit them
+data/
+results/
+results_quick/
+
+# Secrets (e.g. EIKON_APP_KEY)
+.env
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# PDFs 
+*.pdf

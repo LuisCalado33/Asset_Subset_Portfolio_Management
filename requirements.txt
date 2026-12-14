@@ -1,0 +1,7 @@
+# Tested with Python 3.13 and these versions (pandas 3 needs Python 3.11 or later)
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.17.0
+torch==2.10.0
+matplotlib==3.10.8
+jupyter
